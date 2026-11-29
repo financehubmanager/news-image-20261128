@@ -1,0 +1,98 @@
+{
+ "slug": "news-image-20261128",
+ "verdict": "WORTH SUBMIT",
+ "win_rate": 1.0,
+ "n_calls": 2,
+ "total_tokens": 8836,
+ "duels": [
+  [
+   "OLD",
+   {
+    "x": "NEW",
+    "y": "OLD",
+    "calls": [
+     {
+      "order": [
+       "NEW",
+       "OLD"
+      ],
+      "winner": "NEW",
+      "margin": 1,
+      "deciding_criterion": 5,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "tie",
+        "note": "Both clearly state the date in November 2026 and present specific news items for that day."
+       },
+       {
+        "criterion": 2,
+        "winner": "tie",
+        "note": "Both feature strong global breadth across multiple continents, politics, disaster, conflict, and policy."
+       },
+       {
+        "criterion": 3,
+        "winner": "tie",
+        "note": "Both entries are completely clear, self-contained, and easily readable with clear location and category tags."
+       },
+       {
+        "criterion": 4,
+        "winner": "tie",
+        "note": "Both maintain a neutral, matter-of-fact journalistic tone."
+       },
+       {
+        "criterion": 5,
+        "winner": "A",
+        "note": "Entry A's 2x3 card grid below the main lead creates a cleaner, more balanced visual layout than Entry B's stacked rows and dense footer."
+       }
+      ],
+      "reason": "Both entries are exceptionally well-crafted daily news summaries covering late November 2026 dates with great global breadth. Entry A wins by a narrow margin on Craft (Criterion 5) due to its superior 2x3 grid composition, clean top-stroke accents, and balanced typography.",
+      "tokens": 4619
+     },
+     {
+      "order": [
+       "OLD",
+       "NEW"
+      ],
+      "winner": "NEW",
+      "margin": 2,
+      "deciding_criterion": 2,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "tie",
+        "note": "Both clearly specify a single valid date in late November 2026."
+       },
+       {
+        "criterion": 2,
+        "winner": "B",
+        "note": "Entry B covers a slightly broader geographical spread and variety of major international developments."
+       },
+       {
+        "criterion": 3,
+        "winner": "B",
+        "note": "Entry B's structured grid makes scanning independent stories clearer."
+       },
+       {
+        "criterion": 4,
+        "winner": "tie",
+        "note": "Both present news developments neutrally and factually without hype."
+       },
+       {
+        "criterion": 5,
+        "winner": "B",
+        "note": "Entry B features a slightly better balanced visual composition and card hierarchy."
+       }
+      ],
+      "reason": "Entry B offers superior global breadth across seven distinct topics, presented in a clean and easily scannable grid layout.",
+      "tokens": 4217
+     }
+    ],
+    "avg_margin": 1.5,
+    "winner": "NEW",
+    "n_calls": 2,
+    "total_tokens": 8836
+   }
+  ]
+ ]
+}
