@@ -19,9 +19,13 @@ def main():
     # run time, so the two grading runs produce identical bytes.
     out = os.path.join(out_dir, "entry.png")
     shutil.copyfile(os.path.join(here, "entry.png"), out)
-    # The grader collects outputs as another user: leave the file and
-    # its directory world-readable whatever this shell's umask is.
-    os.chmod(out_dir, 0o755)
+    # The grader collects outputs as another user: leave the file
+    # world-readable whatever this shell's umask is. (Do NOT chmod the
+    # output directory itself: the grader runs as uid 65534 and /output
+    # is not owned by it, so chmod on the directory raises
+    # PermissionError and the run exits 1 -- that is what rejected
+    # submission round 1. The file we just created is ours, so chmod
+    # on it always succeeds.)
     os.chmod(out, 0o644)
 
 
